@@ -1,0 +1,5 @@
+{
+  "name": "nimeg",
+  "version": "0.1.0",
+  "description": "Inline handlers checks for HTML pages (typescript, single file, no dependencies)"
+}
